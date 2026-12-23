@@ -1,0 +1,19 @@
+{
+  "format_version": 7,
+  "model_id": "intfloat/multilingual-e5-small",
+  "dimension": 384,
+  "quantization": "i8",
+  "metric": "cosine",
+  "analyzer_id": "gyr-text-v1-ru",
+  "tombstone_generation": 0,
+  "wal_generation": 0,
+  "bm25_num_docs": 0,
+  "bm25_num_tokens": 0,
+  "segments_per_tier": 8,
+  "max_merge_chunks": 100000,
+  "dead_ratio_limit": 0.2,
+  "epoch": 1,
+  "sealed_segments": [],
+  "next_chunk_id": 0,
+  "next_segment_id": 0
+}

@@ -1,0 +1,14 @@
+target/
+web/node_modules/
+web/.svelte-kit/
+data/generated/
+data/*.log
+__pycache__/
+*.pyc
+.env
+*.exe
+*.dll
+*.gguf
+*.onnx
+*.so
+*.dylib

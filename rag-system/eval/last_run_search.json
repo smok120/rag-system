@@ -1,0 +1,1032 @@
+{
+  "queries": 140,
+  "answerable": 120,
+  "unanswerable": 20,
+  "mrr_at_10": 1.0,
+  "recall_at_5": 1.0,
+  "false_positive_rate": 1.0,
+  "denial_rate": null,
+  "chat_unanswered": 0,
+  "records": [
+    {
+      "query": "Что говорится в документе о BM25 — это лексический алгоритм ранжирования, который учитывает частоту терминов и длину документа.?",
+      "file": "bm25.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0304
+    },
+    {
+      "query": "Найди в тексте фразу: BM25 — это лексический алгоритм ранжирования, который учитывает частоту терминов и длину документа.",
+      "file": "bm25.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0108
+    },
+    {
+      "query": "Как описано в документе: BM25 — это лексический алгоритм ранжирования, который учитывает частоту терминов и длину документа.",
+      "file": "bm25.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0344
+    },
+    {
+      "query": "Есть ли в документе информация о BM25 — это лексический алгоритм ранжирования, который учитывает частоту терминов и длину документа.?",
+      "file": "bm25.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0321
+    },
+    {
+      "query": "Что говорится в документе о DOCX шаблоны заполняются по плейсхолдерам и манифесту; форматирование шаблона сохраняется.?",
+      "file": "docx.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.035
+    },
+    {
+      "query": "Найди в тексте фразу: DOCX шаблоны заполняются по плейсхолдерам и манифесту; форматирование шаблона сохраняется.",
+      "file": "docx.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0229
+    },
+    {
+      "query": "Как описано в документе: DOCX шаблоны заполняются по плейсхолдерам и манифесту; форматирование шаблона сохраняется.",
+      "file": "docx.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0255
+    },
+    {
+      "query": "Есть ли в документе информация о DOCX шаблоны заполняются по плейсхолдерам и манифесту; форматирование шаблона сохраняется.?",
+      "file": "docx.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.028
+    },
+    {
+      "query": "Что говорится в документе о Эмбеддинги преобразуют текст в векторы, где близкие по смыслу документы оказываются близко друг к другу.?",
+      "file": "embeddings.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0332
+    },
+    {
+      "query": "Найди в тексте фразу: Эмбеддинги преобразуют текст в векторы, где близкие по смыслу документы оказываются близко друг к другу.",
+      "file": "embeddings.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0324
+    },
+    {
+      "query": "Как описано в документе: Эмбеддинги преобразуют текст в векторы, где близкие по смыслу документы оказываются близко друг к другу.",
+      "file": "embeddings.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0313
+    },
+    {
+      "query": "Есть ли в документе информация о Эмбеддинги преобразуют текст в векторы, где близкие по смыслу документы оказываются близко друг к другу.?",
+      "file": "embeddings.txt",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0318
+    },
+    {
+      "query": "Что говорится в документе о Основа RAG-системы (2026-12-23) Рабочее дерево: E:\\RAGRUST\\rag-system.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0277
+    },
+    {
+      "query": "Найди в тексте фразу: # Основа RAG-системы (2026-12-23) Рабочее дерево: `E:\\RAGRUST\\rag-system`.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0331
+    },
+    {
+      "query": "Как описано в документе: Основа RAG-системы (2026-12-23) Рабочее дерево: E:\\RAGRUST\\rag-system.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.031
+    },
+    {
+      "query": "Есть ли в документе информация о Основа RAG-системы (2026-12-23) Рабочее дерево: E:\\RAGRUST\\rag-system.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0318
+    },
+    {
+      "query": "Что говорится в документе о Ядро — форк Gyrfalcon (E:\\RAGRUST/gyrfalcon-fork) с русским анализатором gyr-text-v1-ru и эмбеддером multilingual-e5-small через ONNX Runtime (mean-пулинг, префиксы?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0385
+    },
+    {
+      "query": "Найди в тексте фразу: Ядро — форк Gyrfalcon (`E:\\RAGRUST/gyrfalcon-fork`) с русским анализатором `gyr-text-v1-ru` и эмбеддером `multilingual-e5-small` через ONNX Runtime (mean-пулинг, префиксы `query:`/`passage:`).",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0335
+    },
+    {
+      "query": "Как описано в документе: Ядро — форк Gyrfalcon (E:\\RAGRUST/gyrfalcon-fork) с русским анализатором gyr-text-v1-ru и эмбеддером multilingual-e5-small через ONNX Runtime (mean-пулинг, префиксы",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0305
+    },
+    {
+      "query": "Есть ли в документе информация о Ядро — форк Gyrfalcon (E:\\RAGRUST/gyrfalcon-fork) с русским анализатором gyr-text-v1-ru и эмбеддером multilingual-e5-small через ONNX Runtime (mean-пулинг, префиксы?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0303
+    },
+    {
+      "query": "Что говорится в документе о Что работает - Индексация .txt/.md/.pdf/.docx структурными чанками (заголовки, parent context, метаданные file/path/type/status/date/heading/chunkindex). - PDF: извлечение?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0315
+    },
+    {
+      "query": "Найди в тексте фразу: ## Что работает - Индексация `.txt`/`.md`/`.pdf`/`.docx` структурными чанками (заголовки, parent context, метаданные `file/path/type/status/date/heading/chunk_index`). - PDF: извлечение текстового",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0339
+    },
+    {
+      "query": "Как описано в документе: Что работает - Индексация .txt/.md/.pdf/.docx структурными чанками (заголовки, parent context, метаданные file/path/type/status/date/heading/chunkindex). - PDF: извлечение",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0287
+    },
+    {
+      "query": "Есть ли в документе информация о Что работает - Индексация .txt/.md/.pdf/.docx структурными чанками (заголовки, parent context, метаданные file/path/type/status/date/heading/chunkindex). - PDF: извлечение?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0149
+    },
+    {
+      "query": "Что говорится в документе о - DOCX: разбор word/document.xml, абзацы и стили заголовков (Heading1…); таблицы и колонтитулы не извлекаются. - Гибридный поиск: BM25 + dense (e5) с взвешенным слиянием?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0342
+    },
+    {
+      "query": "Найди в тексте фразу: - DOCX: разбор `word/document.xml`, абзацы и стили заголовков (`Heading1`…); таблицы и колонтитулы не извлекаются. - Гибридный поиск: BM25 + dense (e5) с взвешенным слиянием (`search.fusion: score`,",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0163
+    },
+    {
+      "query": "Как описано в документе: - DOCX: разбор word/document.xml, абзацы и стили заголовков (Heading1…); таблицы и колонтитулы не извлекаются. - Гибридный поиск: BM25 + dense (e5) с взвешенным слиянием",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0144
+    },
+    {
+      "query": "Есть ли в документе информация о - DOCX: разбор word/document.xml, абзацы и стили заголовков (Heading1…); таблицы и колонтитулы не извлекаются. - Гибридный поиск: BM25 + dense (e5) с взвешенным слиянием?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0144
+    },
+    {
+      "query": "Что говорится в документе о - Локальная LLM: llama-server отдельный процесс, модель Qwen3.5-2B Q4KM, CPU (ngpulayers=0), OpenAI-compatible /v1/chat/completions, стриминг SSE.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0313
+    },
+    {
+      "query": "Найди в тексте фразу: - Локальная LLM: `llama-server` отдельный процесс, модель Qwen3.5-2B Q4_K_M, CPU (`n_gpu_layers=0`), OpenAI-compatible `/v1/chat/completions`, стриминг SSE.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.036
+    },
+    {
+      "query": "Как описано в документе: - Локальная LLM: llama-server отдельный процесс, модель Qwen3.5-2B Q4KM, CPU (ngpulayers=0), OpenAI-compatible /v1/chat/completions, стриминг SSE.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0267
+    },
+    {
+      "query": "Есть ли в документе информация о - Локальная LLM: llama-server отдельный процесс, модель Qwen3.5-2B Q4KM, CPU (ngpulayers=0), OpenAI-compatible /v1/chat/completions, стриминг SSE.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0316
+    },
+    {
+      "query": "Что говорится в документе о Если процесс упал, приложение перезапускает его перед чатом; переключение режима тоже перезапускает llama-server.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0103
+    },
+    {
+      "query": "Найди в тексте фразу: Если процесс упал, приложение перезапускает его перед чатом; переключение режима тоже перезапускает llama-server.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0101
+    },
+    {
+      "query": "Как описано в документе: Если процесс упал, приложение перезапускает его перед чатом; переключение режима тоже перезапускает llama-server.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0238
+    },
+    {
+      "query": "Есть ли в документе информация о Если процесс упал, приложение перезапускает его перед чатом; переключение режима тоже перезапускает llama-server.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0328
+    },
+    {
+      "query": "Что говорится в документе о - HTTP API (axum) на 127.0.0.1:8080: - GET /api/health (статус, LLM, CSRF-токен); - POST /api/search (query, limit); - POST /api/chat (SSE, поиск контекста + ответ LLM); - POST?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0359
+    },
+    {
+      "query": "Найди в тексте фразу: - HTTP API (axum) на `127.0.0.1:8080`: - `GET /api/health` (статус, LLM, CSRF-токен); - `POST /api/search` (query, limit); - `POST /api/chat` (SSE, поиск контекста + ответ LLM); - `POST /api/index`",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.017
+    },
+    {
+      "query": "Как описано в документе: - HTTP API (axum) на 127.0.0.1:8080: - GET /api/health (статус, LLM, CSRF-токен); - POST /api/search (query, limit); - POST /api/chat (SSE, поиск контекста + ответ LLM); - POST",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0313
+    },
+    {
+      "query": "Есть ли в документе информация о - HTTP API (axum) на 127.0.0.1:8080: - GET /api/health (статус, LLM, CSRF-токен); - POST /api/search (query, limit); - POST /api/chat (SSE, поиск контекста + ответ LLM); - POST?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0144
+    },
+    {
+      "query": "Что говорится в документе о /api/documents, GET /api/templates; - POST /api/documents/upload, POST /api/documents/delete, GET /api/documents/download/:name; - GET/PUT /api/settings, POST?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0319
+    },
+    {
+      "query": "Найди в тексте фразу: /api/documents`, `GET /api/templates`; - `POST /api/documents/upload`, `POST /api/documents/delete`, `GET /api/documents/download/:name`; - `GET/PUT /api/settings`, `POST /api/settings/llm/mode`; -",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0354
+    },
+    {
+      "query": "Как описано в документе: /api/documents, GET /api/templates; - POST /api/documents/upload, POST /api/documents/delete, GET /api/documents/download/:name; - GET/PUT /api/settings, POST",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0136
+    },
+    {
+      "query": "Есть ли в документе информация о /api/documents, GET /api/templates; - POST /api/documents/upload, POST /api/documents/delete, GET /api/documents/download/:name; - GET/PUT /api/settings, POST?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0305
+    },
+    {
+      "query": "Что говорится в документе о /api/generate — заполнение DOCX по шаблону (rdocx, read-back, скачивание).?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0271
+    },
+    {
+      "query": "Найди в тексте фразу: /api/generate` — заполнение DOCX по шаблону (rdocx, read-back, скачивание).",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0095
+    },
+    {
+      "query": "Как описано в документе: /api/generate — заполнение DOCX по шаблону (rdocx, read-back, скачивание).",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0223
+    },
+    {
+      "query": "Есть ли в документе информация о /api/generate — заполнение DOCX по шаблону (rdocx, read-back, скачивание).?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.032
+    },
+    {
+      "query": "Что говорится в документе о - Безопасность API: проверка Host (loopback), Origin для мутирующих запросов, CSRF-токен X-CSRF-Token, лимит 10 чат-запросов/мин на клиента.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0349
+    },
+    {
+      "query": "Найди в тексте фразу: - Безопасность API: проверка Host (loopback), Origin для мутирующих запросов, CSRF-токен `X-CSRF-Token`, лимит 10 чат-запросов/мин на клиента.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0328
+    },
+    {
+      "query": "Как описано в документе: - Безопасность API: проверка Host (loopback), Origin для мутирующих запросов, CSRF-токен X-CSRF-Token, лимит 10 чат-запросов/мин на клиента.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0296
+    },
+    {
+      "query": "Есть ли в документе информация о - Безопасность API: проверка Host (loopback), Origin для мутирующих запросов, CSRF-токен X-CSRF-Token, лимит 10 чат-запросов/мин на клиента.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0333
+    },
+    {
+      "query": "Что говорится в документе о - CLI: rag index, rag search, rag ask, rag split, rag generate, rag mode get|set, rag system detect, rag serve.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0284
+    },
+    {
+      "query": "Найди в тексте фразу: - CLI: `rag index`, `rag search`, `rag ask`, `rag split`, `rag generate`, `rag mode get|set`, `rag system detect`, `rag serve`.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0349
+    },
+    {
+      "query": "Как описано в документе: - CLI: rag index, rag search, rag ask, rag split, rag generate, rag mode get|set, rag system detect, rag serve.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0294
+    },
+    {
+      "query": "Есть ли в документе информация о - CLI: rag index, rag search, rag ask, rag split, rag generate, rag mode get|set, rag system detect, rag serve.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0322
+    },
+    {
+      "query": "Что говорится в документе о Запуск bat cd /e/RAGRUST/rag-system set ORTDYLIBPATH=E:\\RAGRUST\\models\\ort\\onnxruntime.dll set GYRORTEP=cpu target\\release\\rag-system.exe index docs --rebuild?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.036
+    },
+    {
+      "query": "Найди в тексте фразу: ## Запуск ```bat cd /e/RAGRUST/rag-system set ORT_DYLIB_PATH=E:\\RAGRUST\\models\\ort\\onnxruntime.dll set GYR_ORT_EP=cpu target\\release\\rag-system.exe index docs --rebuild target\\release\\rag-system.exe",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.034
+    },
+    {
+      "query": "Как описано в документе: Запуск bat cd /e/RAGRUST/rag-system set ORTDYLIBPATH=E:\\RAGRUST\\models\\ort\\onnxruntime.dll set GYRORTEP=cpu target\\release\\rag-system.exe index docs --rebuild",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.03
+    },
+    {
+      "query": "Есть ли в документе информация о Запуск bat cd /e/RAGRUST/rag-system set ORTDYLIBPATH=E:\\RAGRUST\\models\\ort\\onnxruntime.dll set GYRORTEP=cpu target\\release\\rag-system.exe index docs --rebuild?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0334
+    },
+    {
+      "query": "Что говорится в документе о http://127.0.0.1:8080/api/health curl -X POST http://127.0.0.1:8080/api/search -H \"Content-Type: application/json\" -H \"X-CSRF-Token: <token>\" -d \"{\\\"query\\\":\\\"гибридный?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.033
+    },
+    {
+      "query": "Найди в тексте фразу: http://127.0.0.1:8080/api/health curl -X POST http://127.0.0.1:8080/api/search -H 'Content-Type: application/json' -H 'X-CSRF-Token: <token>' -d '{\\'query\\':\\'гибридный поиск\\',\\'limit\\':3}' ```",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0328
+    },
+    {
+      "query": "Как описано в документе: http://127.0.0.1:8080/api/health curl -X POST http://127.0.0.1:8080/api/search -H \"Content-Type: application/json\" -H \"X-CSRF-Token: <token>\" -d \"{\\\"query\\\":\\\"гибридный",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0157
+    },
+    {
+      "query": "Есть ли в документе информация о http://127.0.0.1:8080/api/health curl -X POST http://127.0.0.1:8080/api/search -H \"Content-Type: application/json\" -H \"X-CSRF-Token: <token>\" -d \"{\\\"query\\\":\\\"гибридный?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.03
+    },
+    {
+      "query": "Что говорится в документе о Токен берётся из /api/health (csrftoken).?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0235
+    },
+    {
+      "query": "Найди в тексте фразу: Токен берётся из `/api/health` (`csrf_token`).",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0337
+    },
+    {
+      "query": "Как описано в документе: Токен берётся из /api/health (csrftoken).",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0089
+    },
+    {
+      "query": "Есть ли в документе информация о Токен берётся из /api/health (csrftoken).?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0079
+    },
+    {
+      "query": "Что говорится в документе о Проверка Сценарий E:/RAGRUST/.tmp/apie2e.py (старт сервера, индексация, поиск, чат, перезапуск LLM, права, DOCX-генерация, инкрементальная замена документа) — 26 проверок, все?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0144
+    },
+    {
+      "query": "Найди в тексте фразу: ## Проверка Сценарий `E:/RAGRUST/.tmp/api_e2e.py` (старт сервера, индексация, поиск, чат, перезапуск LLM, права, DOCX-генерация, инкрементальная замена документа) — 26 проверок, все проходят: - поиск",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0404
+    },
+    {
+      "query": "Как описано в документе: Проверка Сценарий E:/RAGRUST/.tmp/apie2e.py (старт сервера, индексация, поиск, чат, перезапуск LLM, права, DOCX-генерация, инкрементальная замена документа) — 26 проверок, все",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.014
+    },
+    {
+      "query": "Есть ли в документе информация о Проверка Сценарий E:/RAGRUST/.tmp/apie2e.py (старт сервера, индексация, поиск, чат, перезапуск LLM, права, DOCX-генерация, инкрементальная замена документа) — 26 проверок, все?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0303
+    },
+    {
+      "query": "Что говорится в документе о /api/chat отвечает по контексту и показывает источники (в CLI) / SSE-токены (в API); - перезапуск LLM в режиме cpu работает, после перезапуска чат отвечает; - без CSRF и с чужом?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0323
+    },
+    {
+      "query": "Найди в тексте фразу: `/api/chat` отвечает по контексту и показывает источники (в CLI) / SSE-токены (в API); - перезапуск LLM в режиме `cpu` работает, после перезапуска чат отвечает; - без CSRF и с чужом Host — 403; -",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.015
+    },
+    {
+      "query": "Как описано в документе: /api/chat отвечает по контексту и показывает источники (в CLI) / SSE-токены (в API); - перезапуск LLM в режиме cpu работает, после перезапуска чат отвечает; - без CSRF и с чужом",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0131
+    },
+    {
+      "query": "Есть ли в документе информация о /api/chat отвечает по контексту и показывает источники (в CLI) / SSE-токены (в API); - перезапуск LLM в режиме cpu работает, после перезапуска чат отвечает; - без CSRF и с чужом?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0347
+    },
+    {
+      "query": "Что говорится в документе о не находится, новая — находится; - /api/generate создаёт DOCX по templates/raport.docx + raport.manifest.yaml, скачивание отдаёт валидный .docx.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0145
+    },
+    {
+      "query": "Найди в тексте фразу: не находится, новая — находится; - `/api/generate` создаёт DOCX по `templates/raport.docx` + `raport.manifest.yaml`, скачивание отдаёт валидный .docx.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.033
+    },
+    {
+      "query": "Как описано в документе: не находится, новая — находится; - /api/generate создаёт DOCX по templates/raport.docx + raport.manifest.yaml, скачивание отдаёт валидный .docx.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0314
+    },
+    {
+      "query": "Есть ли в документе информация о не находится, новая — находится; - /api/generate создаёт DOCX по templates/raport.docx + raport.manifest.yaml, скачивание отдаёт валидный .docx.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0315
+    },
+    {
+      "query": "Что говорится в документе о CLI: rag index docs --rebuild — 9 файлов, 22 чанка, epoch 1 (включая sample.pdf/sample.docx). ## Веб и CLI Веб-интерфейс — SvelteKit (rag-system/web), сборка статики в web/build,?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0159
+    },
+    {
+      "query": "Найди в тексте фразу: CLI: `rag index docs --rebuild` — 9 файлов, 22 чанка, epoch 1 (включая `sample.pdf`/`sample.docx`). ## Веб и CLI Веб-интерфейс — SvelteKit (`rag-system/web`), сборка статики в `web/build`, раздаётся",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0353
+    },
+    {
+      "query": "Как описано в документе: CLI: rag index docs --rebuild — 9 файлов, 22 чанка, epoch 1 (включая sample.pdf/sample.docx). ## Веб и CLI Веб-интерфейс — SvelteKit (rag-system/web), сборка статики в web/build,",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0288
+    },
+    {
+      "query": "Есть ли в документе информация о CLI: rag index docs --rebuild — 9 файлов, 22 чанка, epoch 1 (включая sample.pdf/sample.docx). ## Веб и CLI Веб-интерфейс — SvelteKit (rag-system/web), сборка статики в web/build,?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0337
+    },
+    {
+      "query": "Что говорится в документе о В интерфейсе есть экраны: чат с SSE-ответом и источниками, база знаний (список, загрузка файла, удаление, переиндексация), шаблоны (выбор шаблона, форма полей, генерация DOCX и?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0288
+    },
+    {
+      "query": "Найди в тексте фразу: В интерфейсе есть экраны: чат с SSE-ответом и источниками, база знаний (список, загрузка файла, удаление, переиндексация), шаблоны (выбор шаблона, форма полей, генерация DOCX и скачивание), настройки",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0331
+    },
+    {
+      "query": "Как описано в документе: В интерфейсе есть экраны: чат с SSE-ответом и источниками, база знаний (список, загрузка файла, удаление, переиндексация), шаблоны (выбор шаблона, форма полей, генерация DOCX и",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0311
+    },
+    {
+      "query": "Есть ли в документе информация о В интерфейсе есть экраны: чат с SSE-ответом и источниками, база знаний (список, загрузка файла, удаление, переиндексация), шаблоны (выбор шаблона, форма полей, генерация DOCX и?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0317
+    },
+    {
+      "query": "Что говорится в документе о Темы тёмная/светлая, русский язык, без CDN.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0258
+    },
+    {
+      "query": "Найди в тексте фразу: Темы тёмная/светлая, русский язык, без CDN.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0085
+    },
+    {
+      "query": "Как описано в документе: Темы тёмная/светлая, русский язык, без CDN.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0073
+    },
+    {
+      "query": "Есть ли в документе информация о Темы тёмная/светлая, русский язык, без CDN.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0079
+    },
+    {
+      "query": "Что говорится в документе о CLI: rag mode get, rag mode set cpu|gpu|auto, rag system detect, rag generate raport -f fio='...' -f text='...'; сообщения на русском. mode set перезапускает llama-server с новым?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0293
+    },
+    {
+      "query": "Найди в тексте фразу: CLI: `rag mode get`, `rag mode set cpu|gpu|auto`, `rag system detect`, `rag generate raport -f fio='...' -f text='...'`; сообщения на русском. `mode set` перезапускает llama-server с новым",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0329
+    },
+    {
+      "query": "Как описано в документе: CLI: rag mode get, rag mode set cpu|gpu|auto, rag system detect, rag generate raport -f fio='...' -f text='...'; сообщения на русском. mode set перезапускает llama-server с новым",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0307
+    },
+    {
+      "query": "Есть ли в документе информация о CLI: rag mode get, rag mode set cpu|gpu|auto, rag system detect, rag generate raport -f fio='...' -f text='...'; сообщения на русском. mode set перезапускает llama-server с новым?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0325
+    },
+    {
+      "query": "Что говорится в документе о Сборка веба: cd rag-system/web && npm install && npm run build (результат — web/build). Проверка веба: GET / отдаёт интерфейс, загрузка/поиск/удаление тестового файла через API?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0141
+    },
+    {
+      "query": "Найди в тексте фразу: Сборка веба: `cd rag-system/web && npm install && npm run build` (результат — `web/build`). Проверка веба: `GET /` отдаёт интерфейс, загрузка/поиск/удаление тестового файла через API проходили; e2e —",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0357
+    },
+    {
+      "query": "Как описано в документе: Сборка веба: cd rag-system/web && npm install && npm run build (результат — web/build). Проверка веба: GET / отдаёт интерфейс, загрузка/поиск/удаление тестового файла через API",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0302
+    },
+    {
+      "query": "Есть ли в документе информация о Сборка веба: cd rag-system/web && npm install && npm run build (результат — web/build). Проверка веба: GET / отдаёт интерфейс, загрузка/поиск/удаление тестового файла через API?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0316
+    },
+    {
+      "query": "Что говорится в документе о Браузер: экран «Шаблоны» → выбор raport → заполнение 6 полей → «Сгенерировать DOCX» → «Скачать DOCX»; скачанный файл содержит все значения и не содержит плейсхолдеров.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0306
+    },
+    {
+      "query": "Найди в тексте фразу: Браузер: экран «Шаблоны» → выбор `raport` → заполнение 6 полей → «Сгенерировать DOCX» → «Скачать DOCX»; скачанный файл содержит все значения и не содержит плейсхолдеров.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0129
+    },
+    {
+      "query": "Как описано в документе: Браузер: экран «Шаблоны» → выбор raport → заполнение 6 полей → «Сгенерировать DOCX» → «Скачать DOCX»; скачанный файл содержит все значения и не содержит плейсхолдеров.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0348
+    },
+    {
+      "query": "Есть ли в документе информация о Браузер: экран «Шаблоны» → выбор raport → заполнение 6 полей → «Сгенерировать DOCX» → «Скачать DOCX»; скачанный файл содержит все значения и не содержит плейсхолдеров.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.032
+    },
+    {
+      "query": "Что говорится в документе о DOCX-генерация - Модуль src/docx.rs использует rdocx 0.18: открывает шаблон, заменяет {{field}} (включая таблицы/колонтитулы), сохраняет результат, делает read-back через rdocx и?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.032
+    },
+    {
+      "query": "Найди в тексте фразу: ## DOCX-генерация - Модуль `src/docx.rs` использует `rdocx` 0.18: открывает шаблон, заменяет `{{field}}` (включая таблицы/колонтитулы), сохраняет результат, делает read-back через rdocx и проверяет",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0173
+    },
+    {
+      "query": "Как описано в документе: DOCX-генерация - Модуль src/docx.rs использует rdocx 0.18: открывает шаблон, заменяет {{field}} (включая таблицы/колонтитулы), сохраняет результат, делает read-back через rdocx и",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0317
+    },
+    {
+      "query": "Есть ли в документе информация о DOCX-генерация - Модуль src/docx.rs использует rdocx 0.18: открывает шаблон, заменяет {{field}} (включая таблицы/колонтитулы), сохраняет результат, делает read-back через rdocx и?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0318
+    },
+    {
+      "query": "Что говорится в документе о - Демо-шаблон: templates/raport.docx + templates/raport.manifest.yaml (поля fio, position, date, osnovanie, text, signature; типы/обязательность/источник).?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0293
+    },
+    {
+      "query": "Найди в тексте фразу: - Демо-шаблон: `templates/raport.docx` + `templates/raport.manifest.yaml` (поля `fio`, `position`, `date`, `osnovanie`, `text`, `signature`; типы/обязательность/источник).",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0349
+    },
+    {
+      "query": "Как описано в документе: - Демо-шаблон: templates/raport.docx + templates/raport.manifest.yaml (поля fio, position, date, osnovanie, text, signature; типы/обязательность/источник).",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0288
+    },
+    {
+      "query": "Есть ли в документе информация о - Демо-шаблон: templates/raport.docx + templates/raport.manifest.yaml (поля fio, position, date, osnovanie, text, signature; типы/обязательность/источник).?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.032
+    },
+    {
+      "query": "Что говорится в документе о - API: POST /api/generate (template, fields) → downloadurl; GET /api/documents/download/:name. - Пустые поля заполняются по source: search — поиск по query (по умолчанию имя?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0354
+    },
+    {
+      "query": "Найди в тексте фразу: - API: `POST /api/generate` (`template`, `fields`) → `download_url`; `GET /api/documents/download/:name`. - Пустые поля заполняются по `source`: `search` — поиск по `query` (по умолчанию имя поля),",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0321
+    },
+    {
+      "query": "Как описано в документе: - API: POST /api/generate (template, fields) → downloadurl; GET /api/documents/download/:name. - Пустые поля заполняются по source: search — поиск по query (по умолчанию имя",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0289
+    },
+    {
+      "query": "Есть ли в документе информация о - API: POST /api/generate (template, fields) → downloadurl; GET /api/documents/download/:name. - Пустые поля заполняются по source: search — поиск по query (по умолчанию имя?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0308
+    },
+    {
+      "query": "Что говорится в документе о - CLI: rag generate raport -f fio=... -f date=... .... - Тест: 6 замен, в результате нет плейсхолдеров, значения присутствуют в word/document.xml; e2e проверяет 200 и скачивание.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0326
+    },
+    {
+      "query": "Найди в тексте фразу: - CLI: `rag generate raport -f fio=... -f date=... ...`. - Тест: 6 замен, в результате нет плейсхолдеров, значения присутствуют в `word/document.xml`; e2e проверяет 200 и скачивание.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0154
+    },
+    {
+      "query": "Как описано в документе: - CLI: rag generate raport -f fio=... -f date=... .... - Тест: 6 замен, в результате нет плейсхолдеров, значения присутствуют в word/document.xml; e2e проверяет 200 и скачивание.",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0319
+    },
+    {
+      "query": "Есть ли в документе информация о - CLI: rag generate raport -f fio=... -f date=... .... - Тест: 6 замен, в результате нет плейсхолдеров, значения присутствуют в word/document.xml; e2e проверяет 200 и скачивание.?",
+      "file": "foundation.md",
+      "kind": "answerable",
+      "rank": 1,
+      "latency_s": 0.0333
+    },
+    {
+      "query": "Какая погода в Удмуртии завтра?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0238
+    },
+    {
+      "query": "Каков квотный лимит на выбросы завода?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0159
+    },
+    {
+      "query": "Кто будет руководителем проекта в 2027 году?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0156
+    },
+    {
+      "query": "Какой курс доллара к евро на 1 января 2027?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0167
+    },
+    {
+      "query": "Какая зарплата у разработчика в Ижевске?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0303
+    },
+    {
+      "query": "Какие санитарные нормы для кухни?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0302
+    },
+    {
+      "query": "Какой налог на имущество в 2026?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0062
+    },
+    {
+      "query": "Какая температура в Ижевске в июле?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0257
+    },
+    {
+      "query": "Кто автор книги про машинное обучение?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0058
+    },
+    {
+      "query": "Какие графики работы в больнице?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0256
+    },
+    {
+      "query": "Какой адрес офиса компании?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0056
+    },
+    {
+      "query": "Какая модель телефона лучшая?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0266
+    },
+    {
+      "query": "Какие дисциплины в университете?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0154
+    },
+    {
+      "query": "Какая ставка по ипотеке?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0058
+    },
+    {
+      "query": "Какие правила хранения продуктов?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0253
+    },
+    {
+      "query": "Кто президент страны?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0055
+    },
+    {
+      "query": "Какая погода в Москве?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0253
+    },
+    {
+      "query": "Какой план на рынке акций?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0059
+    },
+    {
+      "query": "Какие требования к вождению?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0054
+    },
+    {
+      "query": "Какая цена на электроэнергию?",
+      "file": "",
+      "kind": "unanswerable",
+      "false_positive": true,
+      "denied": false,
+      "chat_excerpt": "",
+      "latency_s": 0.0201
+    }
+  ]
+}

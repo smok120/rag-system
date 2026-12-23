@@ -1,0 +1,29 @@
+template: raport
+placeholders: "{{field}}"
+fields:
+  - name: fio
+    type: string
+    required: true
+    source: user
+  - name: position
+    type: string
+    required: true
+    source: user
+  - name: date
+    type: date
+    required: true
+    source: user
+  - name: osnovanie
+    type: string
+    required: true
+    source: search
+    query: "гибридный поиск"
+  - name: text
+    type: string
+    required: true
+    source: llm
+    prompt: "Сформулируй краткий текст увольнения сотрудника. Если данных мало, используй нейтральную формулировку без выдумывания фактов."
+  - name: signature
+    type: string
+    required: false
+    source: user

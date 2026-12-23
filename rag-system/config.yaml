@@ -1,0 +1,51 @@
+server:
+  host: 127.0.0.1
+  port: 8080
+  max_upload_mb: 50
+  csrf: true
+runtime:
+  mode: auto
+  gpu_backend: auto
+index:
+  path: data/index
+  corpus: docs
+  analyzer: ru
+  chunking: structural
+  chunk_min_chars: 400
+  chunk_max_chars: 1200
+  include_parent_context: true
+embedder:
+  type: ort
+  model_dir: ../models/e5-small
+  model_id: intfloat/multilingual-e5-small
+  dimension: 384
+  pooling: mean
+  normalize: true
+  query_prefix: 'query: '
+  passage_prefix: 'passage: '
+  device: auto
+  auto_download: false
+search:
+  top_k: 5
+  fusion: score
+  bm25_weight: 0.45
+  dense_weight: 0.55
+  rerank: false
+llm:
+  engine: llama-server
+  server_path: bin/llama-server.exe
+  port: 8081
+  model_path: ../models/Qwen3.5-2B-Q4_K_M.gguf
+  n_ctx: 4096
+  n_threads: 0
+  n_gpu_layers: 0
+  temperature: 0.2
+  max_tokens: 512
+  max_concurrent: 1
+docx:
+  templates_dir: templates
+  placeholder_format: '{{field}}'
+  library: rdocx
+ui:
+  language: ru
+  theme: auto
