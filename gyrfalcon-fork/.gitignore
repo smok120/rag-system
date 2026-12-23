@@ -1,0 +1,9 @@
+/target
+/bench/reports
+/bench/fixtures
+/.models
+/.data
+/bench/traces
+__pycache__/
+.pytest_cache/
+/crates/gyrfalcon-py/python/gyrfalcon/*.so

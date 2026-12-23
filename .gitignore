@@ -12,3 +12,6 @@ __pycache__/
 *.onnx
 *.so
 *.dylib
+gyrfalcon-fork/.git/
+gyrfalcon-fork/target/
+gyrfalcon-fork/bench/

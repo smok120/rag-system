@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["crates/gyrfalcon", "crates/gyrfalcon-ingest", "crates/gyr-cli", "crates/gyrfalcon-py"]
+# The Python module builds through maturin (crates/gyrfalcon-py/pyproject.toml).
+default-members = ["crates/gyrfalcon", "crates/gyrfalcon-ingest", "crates/gyr-cli"]
+
+[workspace.package]
+edition = "2021"
+license = "Apache-2.0"
+
+# USearch and Tantivy are unusable unoptimized; tests build 100,000-chunk segments.
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.dev]
+opt-level = 1
