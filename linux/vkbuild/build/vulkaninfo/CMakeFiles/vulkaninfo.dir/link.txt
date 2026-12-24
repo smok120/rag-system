@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/vulkaninfo.dir/vulkaninfo.cpp.o -o vulkaninfo  -ldl /usr/lib/x86_64-linux-gnu/libxcb.so 

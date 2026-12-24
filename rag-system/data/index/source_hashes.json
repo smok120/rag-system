@@ -1,15 +1,15 @@
 [
   [
     "bm25.txt",
-    "190385a8562764ca920b3f7060ddfbe33f92d64b3cb1aec6468cda68b7d6caaf"
+    "de904318fb75a8983929741d70663c6b7245784f68f9662a5eab19a16f05594e"
   ],
   [
     "docx.txt",
-    "0583068eadd68b3cecb46c16b3ce91c83cf81669e7e47a544a44325f7e355021"
+    "9807e128f5e8bfeea6476b596ee49c8bfd01e0e7238713ec6423136f8e628ade"
   ],
   [
     "embeddings.txt",
-    "3fdcf8a90a7b672237a895e56427888b40e3e0aef1279e1feb8b01af554eda24"
+    "48f612e8a7ba1af8af4f6974d72bb2d9e7424e36ab3861913dc70aa95f69a662"
   ],
   [
     "foundation.md",
@@ -17,7 +17,7 @@
   ],
   [
     "pdf.txt",
-    "7e3125041b17b73a91af1298fa037904988bc8882707b3bc2cd4d60b4ff18ed4"
+    "1fc1d039bf6fbd9442b7cf4620c1aafb2c28b71c336ccd1edb7e460863d147ea"
   ],
   [
     "sample.docx",
@@ -29,10 +29,94 @@
   ],
   [
     "search.txt",
-    "e9cf9478a086393ba11e715a33c1f296a1be6001483b06b79b54df222bdd2ace"
+    "3831d452951c3e94490cff0d5781373840a0d6785c703fcee5d2b22ec55a4ade"
   ],
   [
     "structure.md",
-    "51a71f57ff934d44046c10e46fc86d33971e084770e730db755c54e30167d73c"
+    "7cb3d917692c173887a753a88c6e33d8d8950c7c88234a8fdabfc59ed89876ec"
+  ],
+  [
+    "test20/t01-vulkan.md",
+    "66b0f5ffabb9eb3c2c1c01d326f3fb7de400cb2c5651dd4ad677a87bd4af522b"
+  ],
+  [
+    "test20/t02-bm25.md",
+    "d124616da4bcd661da66e647e78f17c71d72e6609496b041ae61d142323ebb4b"
+  ],
+  [
+    "test20/t03-embedding.md",
+    "f1c6ee0117b85194dcc5c23293090065599d174a8a61cb2ec79f78715fce6955"
+  ],
+  [
+    "test20/t04-llm.md",
+    "b352b794dedcd3b212832fa82d416ab1e9d1f9325502500ea0c271c3639173e2"
+  ],
+  [
+    "test20/t05-chunker.md",
+    "d1e8294d574d0b619a4c80ff200c630d637a5d2348a625fe3dc4d02225c73840"
+  ],
+  [
+    "test20/t06-retrieval.md",
+    "f1a82b8f7e5d0a014a1b8244a2c9fd8c7110b7133868c232ec0d4a68243e2a5f"
+  ],
+  [
+    "test20/t07-pdf-parser.md",
+    "bf4f731918530310a49afcceeea44f16b7459dddfeb2fa3300eb63aa9011707d"
+  ],
+  [
+    "test20/t08-docx-parser.md",
+    "88c8a4dc27b7e4a9b1a6c5121cefbe3bc552180b2b3ca34eed1545a07a750d29"
+  ],
+  [
+    "test20/t09-server.docx",
+    "1b929447b9afda1304874451de65086a23e5f794ff17abdde3599276501dc896"
+  ],
+  [
+    "test20/t10-index.docx",
+    "a9646ea108f4990b1ad2f1193bfa8bd5850e26e276f7e9fa1288bb6c5d55398a"
+  ],
+  [
+    "test20/t11-gpu-detect.txt",
+    "1ce61f2cd11fc5d31e6fac3274718fb0a70007f63e3a534cb7a2e0eb53b80279"
+  ],
+  [
+    "test20/t12-onnx.txt",
+    "18a18fae155f187b67a8fffdcb07d6c6dcd77961e1de98a206c0d20046339de8"
+  ],
+  [
+    "test20/t13-csrf.txt",
+    "75676ac1049cf8679023814dbf8807f7d5fb9ebf7d49f7f58894f887e6db73d4"
+  ],
+  [
+    "test20/t14-sse.txt",
+    "579459d89dcab715b3f369531c40725f109d5e0f75a751c6a3fed974365c3a04"
+  ],
+  [
+    "test20/t15-frontmatter.txt",
+    "11fa6129cf05cd338a3d1cdda3c92109d9e80c0cc860fb7934da57b51d0327f8"
+  ],
+  [
+    "test20/t16-dedup.txt",
+    "5ebd3dbd8bbca73e5ef835e2dd75d3b09e6544cfa23e10e7223f39fefe80c615"
+  ],
+  [
+    "test20/t17-epoch.txt",
+    "90cdf1461b668e00d066887e3db4d377c959d3aed4f7f1e289e0627eeae97989"
+  ],
+  [
+    "test20/t18-log.txt",
+    "1b3e5693739686112d494f2092d356b75703efbe1d296a61eb8df16007807400"
+  ],
+  [
+    "test20/t19-config.pdf",
+    "f1dcd46957a6226aa5ef5ca1fcc59f2c365dedd83439f1f8b30cc35b46d8913a"
+  ],
+  [
+    "test20/t20-backup.pdf",
+    "028f02089ce331ce37c0881de4b6e902e8146ec3383d7ce9728baf8fa25da913"
+  ],
+  [
+    "Доклад на 04.05.26.docx",
+    "9424ae97b010be929f23694422cf4c0e741c39a5a02f5d9d450416eadc11c6e5"
   ]
 ]

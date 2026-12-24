@@ -1,4 +1,6 @@
 target/
+node_modules/
+.svelte-kit/
 web/node_modules/
 web/.svelte-kit/
 data/generated/
@@ -10,6 +12,7 @@ __pycache__/
 *.dll
 *.gguf
 *.onnx
+models/e5-small/
 *.so
 *.dylib
 gyrfalcon-fork/.git/

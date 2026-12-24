@@ -40,7 +40,7 @@ llm:
   n_threads: 0
   n_gpu_layers: 0
   temperature: 0.2
-  max_tokens: 512
+  max_tokens: 768
   max_concurrent: 1
 docx:
   templates_dir: templates

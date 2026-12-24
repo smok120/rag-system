@@ -1,0 +1,34 @@
+[11:23:25] START /home/dm4593/1RUSTIK/linux/llama-vulkan.tar.gz <- https://github.com/ggml-org/llama.cpp/releases/download/b13683/llama-b13683-bin-ubuntu-vulkan-x64.tar.gz
+[11:23:28] DONE  /home/dm4593/1RUSTIK/linux/llama-vulkan.tar.gz (29504928 bytes)
+[11:23:28] START onnxruntime wheel (pip)
+[11:23:30] DONE  libonnxruntime.so (29352200 bytes)
+[11:23:30] START /home/dm4593/1RUSTIK/models/e5-small/model.onnx <- https://modelscope.cn/models/intfloat/multilingual-e5-small/resolve/master/onnx/model.onnx
+[11:24:12] DONE  /home/dm4593/1RUSTIK/models/e5-small/model.onnx (470268510 bytes)
+[11:24:12] START /home/dm4593/1RUSTIK/models/e5-small/tokenizer.json <- https://modelscope.cn/models/intfloat/multilingual-e5-small/resolve/master/onnx/tokenizer.json
+[11:24:15] DONE  /home/dm4593/1RUSTIK/models/e5-small/tokenizer.json (17082730 bytes)
+[11:24:15] START /home/dm4593/1RUSTIK/models/Qwen3.5-2B-Q4_K_M.gguf <- https://modelscope.cn/models/unsloth/Qwen3.5-2B-GGUF/resolve/master/Qwen3.5-2B-Q4_K_M.gguf
+[11:26:06] DONE  /home/dm4593/1RUSTIK/models/Qwen3.5-2B-Q4_K_M.gguf (1280835840 bytes)
+[11:26:06] ALL DOWNLOADS FINISHED (exit status above per file)
+/home/dm4593/1RUSTIK/linux:
+итого 28892
+-rw-rw-r-- 1 dm4593 dm4593    63758 дек 24 11:23 build.out
+-rw-rw-r-- 1 dm4593 dm4593     1153 дек 24 11:26 download.log
+-rw-rw-r-- 1 dm4593 dm4593     1153 дек 24 11:26 download.out
+-rwxrwxr-x 1 dm4593 dm4593     3228 дек 24 11:23 download.sh
+-rw-rw-r-- 1 dm4593 dm4593 29504928 дек 24 11:23 llama-vulkan.tar.gz
+
+/home/dm4593/1RUSTIK/models:
+итого 1250832
+drwxrwxr-x 2 dm4593 dm4593       4096 дек 24 11:24 e5-small
+-rw-rw-r-- 1 dm4593 dm4593 1280835840 дек 24 11:26 Qwen3.5-2B-Q4_K_M.gguf
+-rw-rw-r-- 1 dm4593 dm4593        626 дек 24 10:46 README.md
+
+/home/dm4593/1RUSTIK/models/e5-small:
+итого 475936
+-rw-rw-r-- 1 dm4593 dm4593 470268510 дек 24 11:24 model.onnx
+-rw-rw-r-- 1 dm4593 dm4593  17082730 дек 24 11:24 tokenizer.json
+
+/home/dm4593/1RUSTIK/rag-system/lib:
+итого 28668
+-rw-rw-r-- 1 dm4593 dm4593 29352200 дек 24 11:23 libonnxruntime.so
+DOWNLOAD_EXIT=0
